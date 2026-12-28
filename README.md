@@ -21,3 +21,10 @@ Based on the available data, we conclude that RisCanvi does not work, and is not
 The audit uses public data published by the Center of Legal Studies and Specialized Training (CEJFE) of the Generalitat de Catalunya. We link to the source instead of republishing it: https://cejfe.gencat.cat/ca/investigacio/dades-obertes/presons/taxa-de-reincidencia-penitenciaria-2020 (dataset file: https://hdl.handle.net/20.500.14226/634)
 
 To run the notebook, download the recidivism dataset ("Base de dades", XLSX) from CEJFE, save it as `reincidencia.xlsx` next to the notebook (3,651 records, 379 columns in the version we used). The original codebooks and reports are also published by CEJFE.
+
+## License
+
+- **Report, summary, codebook and images:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), in `LICENSE-CC-BY-4.0`. Attribution required: *Eticas Foundation, "Automating InJustice: An Adversarial Audit of RisCanvi"*.
+- **Code in the analysis notebook:** MIT, in `LICENSE-MIT`.
+
+The CEJFE dataset is not part of this repository and follows the conditions of its source.
